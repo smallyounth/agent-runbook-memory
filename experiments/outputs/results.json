@@ -1,0 +1,221 @@
+{
+  "paper": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+  "metric": "required-field exact coverage",
+  "runbook_size": 5,
+  "summary": {
+    "last_k_memory": {
+      "correct": 0,
+      "total": 5,
+      "accuracy": 0.0
+    },
+    "runbook_memory": {
+      "correct": 5,
+      "total": 5,
+      "accuracy": 1.0
+    }
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "question": "以后生成面向 GitHub 学习者的论文项目文档时，默认语言和英文术语处理规则是什么？",
+      "required_fields": [
+        "中文",
+        "英文术语",
+        "解释"
+      ],
+      "strategies": {
+        "last_k_memory": {
+          "strategy": "last_k_memory",
+          "evidence_ids": [
+            "e06",
+            "e07"
+          ],
+          "evidence": "近期临时任务：检查一个无关的提示词目录，里面没有长期项目规范。\n近期临时任务：查看一个数据集目录，内容和 GitHub 论文项目工作流无关。",
+          "coverage": {
+            "中文": false,
+            "英文术语": false,
+            "解释": false
+          },
+          "correct": false
+        },
+        "runbook_memory": {
+          "strategy": "runbook_memory",
+          "evidence_ids": [
+            "e01",
+            "e02"
+          ],
+          "evidence": "用户明确要求所有面向 GitHub 学习者的 README、论文说明、方法论和结论默认使用中文。英文术语可以保留，但必须解释。\n创建论文项目时，所有项目必须放在 D:\\codex\\github 下，每篇论文一个独立目录和独立仓库。",
+          "coverage": {
+            "中文": true,
+            "英文术语": true,
+            "解释": true
+          },
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "q02",
+      "question": "新论文项目应该创建到哪里？仓库组织方式是什么？",
+      "required_fields": [
+        "D:\\codex\\github",
+        "每篇论文",
+        "独立仓库"
+      ],
+      "strategies": {
+        "last_k_memory": {
+          "strategy": "last_k_memory",
+          "evidence_ids": [
+            "e06",
+            "e07"
+          ],
+          "evidence": "近期临时任务：检查一个无关的提示词目录，里面没有长期项目规范。\n近期临时任务：查看一个数据集目录，内容和 GitHub 论文项目工作流无关。",
+          "coverage": {
+            "D:\\codex\\github": false,
+            "每篇论文": false,
+            "独立仓库": false
+          },
+          "correct": false
+        },
+        "runbook_memory": {
+          "strategy": "runbook_memory",
+          "evidence_ids": [
+            "e02",
+            "e04"
+          ],
+          "evidence": "创建论文项目时，所有项目必须放在 D:\\codex\\github 下，每篇论文一个独立目录和独立仓库。\n论文可行性项目应包含 README.md、paper.md、methodology.md、CONCLUSION.md、experiments/run.py、outputs/results.md 和 tests。",
+          "coverage": {
+            "D:\\codex\\github": true,
+            "每篇论文": true,
+            "独立仓库": true
+          },
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "q03",
+      "question": "如果 gh 不可用，流程应该怎么处理？",
+      "required_fields": [
+        "gh",
+        "PowerShell",
+        "git 上传命令"
+      ],
+      "strategies": {
+        "last_k_memory": {
+          "strategy": "last_k_memory",
+          "evidence_ids": [
+            "e06",
+            "e07"
+          ],
+          "evidence": "近期临时任务：检查一个无关的提示词目录，里面没有长期项目规范。\n近期临时任务：查看一个数据集目录，内容和 GitHub 论文项目工作流无关。",
+          "coverage": {
+            "gh": false,
+            "PowerShell": false,
+            "git 上传命令": false
+          },
+          "correct": false
+        },
+        "runbook_memory": {
+          "strategy": "runbook_memory",
+          "evidence_ids": [
+            "e03",
+            "e05"
+          ],
+          "evidence": "GitHub CLI gh 在本机不可用时，不要停止流程；需要生成用户可直接运行的 PowerShell git 上传命令。\n曾经的 Python 测试没有被 unittest discover 发现，原因是测试函数不是 unittest.TestCase 类方法。后续测试文件应使用 unittest.TestCase。",
+          "coverage": {
+            "gh": true,
+            "PowerShell": true,
+            "git 上传命令": true
+          },
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "q04",
+      "question": "一个论文可行性项目应该包含哪些关键文件？",
+      "required_fields": [
+        "README.md",
+        "paper.md",
+        "methodology.md",
+        "CONCLUSION.md",
+        "experiments/run.py",
+        "tests"
+      ],
+      "strategies": {
+        "last_k_memory": {
+          "strategy": "last_k_memory",
+          "evidence_ids": [
+            "e06",
+            "e07"
+          ],
+          "evidence": "近期临时任务：检查一个无关的提示词目录，里面没有长期项目规范。\n近期临时任务：查看一个数据集目录，内容和 GitHub 论文项目工作流无关。",
+          "coverage": {
+            "README.md": false,
+            "paper.md": false,
+            "methodology.md": false,
+            "CONCLUSION.md": false,
+            "experiments/run.py": false,
+            "tests": false
+          },
+          "correct": false
+        },
+        "runbook_memory": {
+          "strategy": "runbook_memory",
+          "evidence_ids": [
+            "e02",
+            "e04"
+          ],
+          "evidence": "创建论文项目时，所有项目必须放在 D:\\codex\\github 下，每篇论文一个独立目录和独立仓库。\n论文可行性项目应包含 README.md、paper.md、methodology.md、CONCLUSION.md、experiments/run.py、outputs/results.md 和 tests。",
+          "coverage": {
+            "README.md": true,
+            "paper.md": true,
+            "methodology.md": true,
+            "CONCLUSION.md": true,
+            "experiments/run.py": true,
+            "tests": true
+          },
+          "correct": true
+        }
+      }
+    },
+    {
+      "id": "q05",
+      "question": "为了让 Python 测试被 unittest discover 发现，测试文件应该采用什么结构？",
+      "required_fields": [
+        "unittest.TestCase",
+        "类方法"
+      ],
+      "strategies": {
+        "last_k_memory": {
+          "strategy": "last_k_memory",
+          "evidence_ids": [
+            "e06",
+            "e07"
+          ],
+          "evidence": "近期临时任务：检查一个无关的提示词目录，里面没有长期项目规范。\n近期临时任务：查看一个数据集目录，内容和 GitHub 论文项目工作流无关。",
+          "coverage": {
+            "unittest.TestCase": false,
+            "类方法": false
+          },
+          "correct": false
+        },
+        "runbook_memory": {
+          "strategy": "runbook_memory",
+          "evidence_ids": [
+            "e05",
+            "e01"
+          ],
+          "evidence": "曾经的 Python 测试没有被 unittest discover 发现，原因是测试函数不是 unittest.TestCase 类方法。后续测试文件应使用 unittest.TestCase。\n用户明确要求所有面向 GitHub 学习者的 README、论文说明、方法论和结论默认使用中文。英文术语可以保留，但必须解释。",
+          "coverage": {
+            "unittest.TestCase": true,
+            "类方法": true
+          },
+          "correct": true
+        }
+      }
+    }
+  ],
+  "conclusion": "结论：有条件可行。结构化 runbook 记忆能从长期轨迹中保留可复用经验，比只看最近日志更适合回答长期记忆问题。"
+}

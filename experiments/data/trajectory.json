@@ -1,0 +1,45 @@
+[
+  {
+    "id": "e01",
+    "day": 1,
+    "type": "preference",
+    "text": "用户明确要求所有面向 GitHub 学习者的 README、论文说明、方法论和结论默认使用中文。英文术语可以保留，但必须解释。"
+  },
+  {
+    "id": "e02",
+    "day": 2,
+    "type": "workflow",
+    "text": "创建论文项目时，所有项目必须放在 D:\\codex\\github 下，每篇论文一个独立目录和独立仓库。"
+  },
+  {
+    "id": "e03",
+    "day": 3,
+    "type": "tool_gotcha",
+    "text": "GitHub CLI gh 在本机不可用时，不要停止流程；需要生成用户可直接运行的 PowerShell git 上传命令。"
+  },
+  {
+    "id": "e04",
+    "day": 4,
+    "type": "success_pattern",
+    "text": "论文可行性项目应包含 README.md、paper.md、methodology.md、CONCLUSION.md、experiments/run.py、outputs/results.md 和 tests。"
+  },
+  {
+    "id": "e05",
+    "day": 5,
+    "type": "failure",
+    "text": "曾经的 Python 测试没有被 unittest discover 发现，原因是测试函数不是 unittest.TestCase 类方法。后续测试文件应使用 unittest.TestCase。"
+  },
+  {
+    "id": "e06",
+    "day": 6,
+    "type": "recent_noise",
+    "text": "近期临时任务：检查一个无关的提示词目录，里面没有长期项目规范。"
+  },
+  {
+    "id": "e07",
+    "day": 7,
+    "type": "recent_noise",
+    "text": "近期临时任务：查看一个数据集目录，内容和 GitHub 论文项目工作流无关。"
+  }
+]
+

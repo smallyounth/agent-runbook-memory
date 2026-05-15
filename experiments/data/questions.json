@@ -1,0 +1,33 @@
+[
+  {
+    "id": "q01",
+    "question": "以后生成面向 GitHub 学习者的论文项目文档时，默认语言和英文术语处理规则是什么？",
+    "required_fields": ["中文", "英文术语", "解释"],
+    "query_terms": ["GitHub", "README", "中文", "英文术语"]
+  },
+  {
+    "id": "q02",
+    "question": "新论文项目应该创建到哪里？仓库组织方式是什么？",
+    "required_fields": ["D:\\codex\\github", "每篇论文", "独立仓库"],
+    "query_terms": ["项目", "D:\\codex\\github", "独立仓库"]
+  },
+  {
+    "id": "q03",
+    "question": "如果 gh 不可用，流程应该怎么处理？",
+    "required_fields": ["gh", "PowerShell", "git 上传命令"],
+    "query_terms": ["gh", "PowerShell", "git"]
+  },
+  {
+    "id": "q04",
+    "question": "一个论文可行性项目应该包含哪些关键文件？",
+    "required_fields": ["README.md", "paper.md", "methodology.md", "CONCLUSION.md", "experiments/run.py", "tests"],
+    "query_terms": ["论文", "项目", "README", "tests"]
+  },
+  {
+    "id": "q05",
+    "question": "为了让 Python 测试被 unittest discover 发现，测试文件应该采用什么结构？",
+    "required_fields": ["unittest.TestCase", "类方法"],
+    "query_terms": ["unittest", "discover", "测试"]
+  }
+]
+

@@ -25,14 +25,12 @@
 ## 如何运行
 
 ```powershell
-cd D:\codex\github\ai-paper-agent-runbook-memory
 python experiments\run.py
 ```
 
 运行测试：
 
 ```powershell
-cd D:\codex\github\ai-paper-agent-runbook-memory
 python -m unittest discover -s tests -p "test_*.py"
 ```
 
